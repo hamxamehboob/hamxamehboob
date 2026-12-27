@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="assets/impact.svg" alt="30+ projects shipped · 12 App Store & Google Play releases · clients in 9 countries · reply within 24 hours" width="100%"/>
+<img src="assets/impact.svg" alt="30+ projects shipped · 13 App Store & Google Play releases · clients in 9 countries · reply within 24 hours" width="100%"/>
 
 </div>
 
@@ -89,11 +89,30 @@ I'm **Hamza**, a software consultant from **Karachi, Pakistan 🇵🇰**. I lead
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.hamzamehboob.me/"><img src="assets/projects/druba-app.jpg" alt="Druba barbershop booking app" width="100%"/></a>
+      <a href="https://play.google.com/store/apps/details?id=com.zameendari.app"><img src="assets/projects/zameendari.jpg" alt="Zameendari farm accounting app" width="100%"/></a>
+      <h3>🌾 Zameendari: farm accounting</h3>
+      Landowners in Pakistan record land, crops, expenses and sales, and see profit or loss for every field. At season's end the app works out each sharecropper's settlement and turns it into a PDF to share. <b>70+ screens in English, Urdu and Sindhi, with Premium subscriptions.</b>
+      <br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.zameendari.app"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a>
+      <br/><sub>Flutter · Node.js · Express · MongoDB · Firebase</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.hamzamehboob.me/"><img src="assets/projects/zameendari-admin.jpg" alt="Zameendari admin dashboard" width="100%"/></a>
+      <h3>🗂️ Zameendari Admin</h3>
+      The back-office for Zameendari. Staff manage accounts, plans, payments and support tickets, and update the app's crops, help and announcements in three languages without a new release. Farm finances stay private: staff never see a landowner's amounts.
+      <br/><br/>
+      <a href="https://www.hamzamehboob.me/"><img src="https://img.shields.io/badge/Case_study-0B1222?style=flat-square&logo=googlechrome&logoColor=2DD4BF" alt="Case study"/></a>
+      <br/><sub>React · TypeScript · Tailwind · Node.js · MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.druba.app"><img src="assets/projects/druba-app.jpg" alt="Druba barbershop booking app" width="100%"/></a>
       <h3>💈 Druba: booking &amp; loyalty</h3>
       A branded app for a premium barbershop in Como, Italy. Clients pick a ritual and a barber, book a real slot and pay in the app, then earn points, rewards and VIP perks. Bilingual (Italian and English).
       <br/><br/>
-      <a href="https://www.hamzamehboob.me/"><img src="https://img.shields.io/badge/Case_study-0B1222?style=flat-square&logo=googlechrome&logoColor=2DD4BF" alt="Case study"/></a>
+      <a href="https://play.google.com/store/apps/details?id=com.druba.app"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a>
+      <a href="https://apps.apple.com/us/app/druba/id6809565679"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a>
       <br/><sub>Flutter · Node.js · Fastify · MongoDB</sub>
     </td>
     <td width="50%" valign="top">
