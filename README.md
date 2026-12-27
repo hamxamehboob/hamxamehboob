@@ -8,7 +8,7 @@
 
 <a href="https://www.fiverr.com/hamzaamehboob"><img src="https://img.shields.io/badge/Hire_me_on_Fiverr-1DBF73?style=for-the-badge" alt="Hire me on Fiverr"/></a>
 <a href="https://www.upwork.com/freelancers/~01efd5ce631be90f37"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"/></a>
-<a href="https://wa.me/message/B3WH27ILRRDDG1"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="https://wa.me/923158786614"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 <a href="mailto:hmtechnologies.work@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <br/>
 <a href="https://www.hamzamehboob.me/"><img src="https://img.shields.io/badge/Portfolio-0B1222?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio"/></a>
@@ -251,7 +251,7 @@ Tell me what you want to build. I'll reply within 24 hours with questions, a rou
 
 <a href="https://www.fiverr.com/hamzaamehboob"><img src="https://img.shields.io/badge/Start_on_Fiverr-1DBF73?style=for-the-badge" alt="Start on Fiverr"/></a>
 <a href="https://www.upwork.com/freelancers/~01efd5ce631be90f37"><img src="https://img.shields.io/badge/Start_on_Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Start on Upwork"/></a>
-<a href="https://wa.me/message/B3WH27ILRRDDG1"><img src="https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp"/></a>
+<a href="https://wa.me/923158786614"><img src="https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp"/></a>
 
 <sub>Also on <a href="http://www.youtube.com/@hamza_mehboob">YouTube</a> · <a href="https://web.facebook.com/hamxa2003/">Facebook</a></sub>
 <br/><br/>
